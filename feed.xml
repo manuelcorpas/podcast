@@ -17,7 +17,7 @@
   <atom:link href="https://manuelcorpas.github.io/podcast/feed.xml" rel="self" type="application/rss+xml"/>
   <link>https://manuelcorpas.com</link>
   <description>AI agents, genomic equity, and the future of bioinformatics. Dr. Manuel Corpas explores agentic genomics, autonomous pipelines, health equity metrics, and building inclusive research infrastructure for precision medicine worldwide. Listen on Spotify: https://open.spotify.com/show/7ybzmeQKx5xfwsGjDsiQZe or on Apple Podcasts: https://podcasts.apple.com/us/podcast/personal-genomics-zone/id1252419814</description>
-  <lastBuildDate>Mon, 23 Nov 2026 04:26:25 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 07 Dec 2026 12:56:05 +0000</lastBuildDate>
   <language>en</language>
   <sy:updatePeriod>hourly</sy:updatePeriod>
   <sy:updateFrequency>1</sy:updateFrequency>
@@ -115,6 +115,32 @@
   <!-- Episode: Memory is infrastructure: what I learned designing memory for AI agents -->
   
   <!-- Episode: Harness engineering: what it takes to make AI agents safe to act on -->
+  
+  <!-- Episode: Agentic genomics: can we trust it? (PMFG Summit 2026, Doha) -->
+  <item>
+    <title>Agentic genomics: can we trust it? (PMFG Summit 2026, Doha)</title>
+    <link>https://www.youtube.com/watch?v=i1MGJK0Q5BY</link>
+    <pubDate>Mon, 07 Dec 2026 12:56:05 +0000</pubDate>
+    <guid isPermaLink="false">https://manuelcorpas.github.io/podcast/audio/2026-12-08-pmfg-agentic-genomics-trust.mp3</guid>
+    <dc:creator><![CDATA[Manuel Corpas]]></dc:creator>
+    <category><![CDATA[Science]]></category>
+    <category><![CDATA[Podcast]]></category>
+    <category><![CDATA[Technology]]></category>
+    <category><![CDATA[Medicine]]></category>
+    <description><![CDATA[A 12-minute talk by Manuel Corpas for the Precision Medicine and the Future of Genomics Summit 2026 in Doha, narrated by an AI voice from his script. An agent handed an empty genome file returned all normal for 51 drugs. Agents lower the barrier to producing an analysis, not to judging one, and you can only judge against evidence. Whose genomes wrote the dosing rules, what happens when an agent meets genomes the references have barely seen, and why every I don't know is a map of where knowledge stops. Trust the check, not the confidence. Video with slides: https://www.youtube.com/watch?v=i1MGJK0Q5BY]]></description>
+    <content:encoded><![CDATA[<p>A 12-minute talk by Manuel Corpas for the Precision Medicine and the Future of Genomics Summit 2026 in Doha, narrated by an AI voice from his script. An agent handed an empty genome file returned all normal for 51 drugs. Agents lower the barrier to producing an analysis, not to judging one, and you can only judge against evidence. Whose genomes wrote the dosing rules, what happens when an agent meets genomes the references have barely seen, and why every I don't know is a map of where knowledge stops. Trust the check, not the confidence. Video with slides: https://www.youtube.com/watch?v=i1MGJK0Q5BY</p>]]></content:encoded>
+    <enclosure url="https://manuelcorpas.github.io/podcast/audio/2026-12-08-pmfg-agentic-genomics-trust.mp3" length="4480878" type="audio/mpeg"/>
+    <itunes:duration>373</itunes:duration>
+    <itunes:author>Manuel Corpas</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:summary>A 12-minute talk by Manuel Corpas for the Precision Medicine and the Future of Genomics Summit 2026 in Doha, narrated by an AI voice from his script. An agent handed an empty genome file returned all normal for 51 drugs. Agents lower the barrier to producing an analysis, not to judging one, and you can only judge against evidence. Whose genomes wrote the dosing rules, what happens when an agent meets genomes the references have barely seen, and why every I don't know is a map of where knowledge stops. Trust the check, not the confidence. Video with slides: https://www.youtube.com/watch?v=i1MGJK0Q5BY</itunes:summary>
+    <itunes:image href="https://corpasfoo.files.wordpress.com/2017/06/podcast.jpg?fit=3000%2C3000"/>
+    <googleplay:author>Manuel Corpas</googleplay:author>
+    <googleplay:explicit>false</googleplay:explicit>
+    <googleplay:description>A 12-minute talk by Manuel Corpas for the Precision Medicine and the Future of Genomics Summit 2026 in Doha, narrated by an AI voice from his script. An agent handed an empty genome file returned all normal for 51 drugs. Agents lower the barrier to producing an analysis, not to judging one, and you can only judge against evidence. Whose genomes wrote the dosing rules, what happens when an agent meets genomes the references have barely seen, and why every I don't know is a map of where knowledge stops. Trust the check, not the confidence. Video with slides: https://www.youtube.com/watch?v=i1MGJK0Q5BY</googleplay:description>
+    <googleplay:image href="https://corpasfoo.files.wordpress.com/2017/06/podcast.jpg?fit=3000%2C3000"/>
+  </item>
+
   <item>
     <title>Harness engineering: what it takes to make AI agents safe to act on</title>
     <link>https://manuelcorpas.com</link>
